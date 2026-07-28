@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mioty — Développeur Full Stack &amp; Ingénieur UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ NOISE / GRID OVERLAY ============ -->
+    <div class="grain"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+
+    <!-- ============ NAV ============ -->
+    <header class="nav">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo">MM<span class="dot">.</span></a>
+
+        <input type="checkbox" id="nav-toggle" class="nav__checkbox" aria-label="Menu Mobile" />
+        <label for="nav-toggle" class="nav__toggle" aria-label="Afficher le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <nav class="nav__links">
+          <a href="#about">À propos</a>
+          <a href="#skills">Compétences</a>
+          <a href="#work">Projets</a>
+          <a href="#experience">Parcours</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="nav__cta nav__cta--mobile">Discutons</a>
+        </nav>
+        <a href="#contact" class="nav__cta nav__cta--desktop">Discutons</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="hero">
+        <div class="hero__inner">
+          <div class="hero__content reveal-up">
+            <span class="eyebrow">
+              <span class="eyebrow__bar"></span> Bonjour, je suis
+            </span>
+
+            <h1 class="hero__title">
+              <span class="hero__title-line hero__title-line--white"
+                >MIOTY</span
+              >
+              <span class="hero__title-line hero__title-line--accent"
+                >MAMPIRAY</span
+              >
+            </h1>
+
+            <p class="hero__role">
+              <span class="typewriter typewriter--1">Développeur Full Stack / Ingénieur UI</span>
+              <span class="typewriter typewriter--2">Créateur d'Expériences / Passionné du Code</span>
+            </p>
+
+            <p class="hero__desc">
+              Je conçois des interfaces rapides et réfléchies ainsi que les
+              systèmes qui les soutiennent — du premier fichier vide jusqu'à la
+              production, avec autant d'attention aux pixels qu'à la
+              performance.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#work" class="btn btn--primary">
+                <span>Voir le Portfolio</span>
+              </a>
+              <a href="#contact" class="btn btn--ghost">
+                <span>Me Contacter</span>
+              </a>
+            </div>
+
+            <div class="hero__meta">
+              <div class="hero__meta-item">
+                <span class="hero__meta-num">01</span>
+                <span class="hero__meta-label">Années<br />d'Expérience</span>
+              </div>
+              <div class="hero__meta-divider"></div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-num">03</span>
+                <span class="hero__meta-label">Projets<br />Livrés</span>
+              </div>
+              <div class="hero__meta-divider"></div>
+              <div class="hero__meta-item">
+                <span class="hero__meta-num">02</span>
+                <span class="hero__meta-label">Clients<br />Satisfaits</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal-up reveal-up--delay-2">
+            <span class="hero__ghost-text" aria-hidden="true">NOVA</span>
+
+            <div class="portrait">
+              <div class="portrait__frame">
+                <div class="portrait__scanline"></div>
+                <img
+                  src="./assets/photo_mi.png"
+                  alt="Portrait de Mioty Mampiray"
+                  class="portrait__img"
+                />
+                <div class="portrait__glow"></div>
+              </div>
+              <div class="portrait__ring"></div>
+
+              <div class="hero__badge-row">
+                <span class="badge badge--html float-a">
+                  <img
+                    class="badge__icon"
+                    src="https://cdn-icons-png.magnific.com/256/174/174854.png?semt=ais_white_label"
+                    alt="HTML5"
+                  />HTML5
+                </span>
+                <span class="badge badge--css float-b">
+                  <img
+                    class="badge__icon"
+                    src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png"
+                    alt="CSS3"
+                  />CSS3
+                </span>
+                <span class="badge badge--js float-c">
+                  <img
+                    class="badge__icon"
+                    src="https://static.vecteezy.com/system/resources/previews/027/127/463/non_2x/javascript-logo-javascript-icon-transparent-free-png.png"
+                    alt="JavaScript"
+                  />JavaScript
+                </span>
+                <span class="badge badge--react float-d">
+                  <img
+                    class="badge__icon"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/960px-React-icon.svg.png"
+                    alt="React"
+                  />React
+                </span>
+                <span class="badge badge--node float-a">
+                  <img
+                    class="badge__icon"
+                    src="https://iconape.com/wp-content/png_logo_vector/node-js-2.png"
+                    alt="Node.js"
+                  />Node.js
+                </span>
+                <span class="badge badge--figma float-b">
+                  <img
+                    class="badge__icon"
+                    src="https://s3-alpha.figma.com/hub/file/1481185752/fa4cd070-6a79-4e1b-b079-8b9b76408595-cover.png"
+                    alt="Figma"
+                  />Figma
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="hero__scroll" aria-label="Défiler vers la section À propos">
+      <span>Défiler</span>
+      <div class="hero__scroll-line"></div>
+    </a>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section about" id="about">
+        <div class="section__inner about__grid">
+          <div class="reveal-left">
+            <span class="section-tag">— À Propos</span>
+            <h2 class="section-title">
+              Transformer des problèmes complexes en<br />
+              logiciels <em>propres et utilisables.</em>
+            </h2>
+            <p class="about__text">
+              Je suis un développeur full stack qui accorde autant d'importance
+              à l'interface que touche l'utilisateur qu'à l'architecture qui la
+              soutient. Mon travail couvre le frontend orienté produit, les
+              systèmes backend résilients et les choix de design qui les
+              relient.
+            </p>
+            <p class="about__text">
+              Passionné par les technologies du web et l'ingénierie logicielle,
+              je développe des applications modernes et performantes — toujours
+              en optimisant la vitesse, la clarté et l'expérience utilisateur.
+            </p>
+            <a href="#contact" class="link-underline"
+              >Démarrer un projet <span>→</span></a
+            >
+          </div>
+
+          <div class="stats reveal-right reveal-right--delay-1">
+            <div class="stat-card">
+              <span class="stat-card__num">01<small>+</small></span>
+              <span class="stat-card__label">Années d'Expérience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num">03<small>+</small></span>
+              <span class="stat-card__label">Projets Réalisés</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num">02<small>+</small></span>
+              <span class="stat-card__label">Clients Satisfaits</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num">08<small>+</small></span>
+              <span class="stat-card__label">Prix &amp; Mentions</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="section skills" id="skills">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up">— Compétences</span>
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">Ce que j'apporte</h2>
+
+          <div class="skills__grid">
+            <div class="skill-card reveal-left">
+              <span class="skill-card__index">01</span>
+              <h3 class="skill-card__title">Ingénierie Frontend</h3>
+              <p class="skill-card__desc">
+                Création d'interfaces instantanées, accessibles et soignées
+                jusqu'à la dernière transition.
+              </p>
+              <div class="skill-card__tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>TypeScript</span><span>React</span><span>Next.js</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal-up reveal-up--delay-1">
+              <span class="skill-card__index">02</span>
+              <h3 class="skill-card__title">Architecture Backend</h3>
+              <p class="skill-card__desc">
+                Conception d'APIs et de couches de données fiables sous une
+                charge de production réelle.
+              </p>
+              <div class="skill-card__tags">
+                <span>Node.js</span><span>NestJS</span><span>PostgreSQL</span
+                ><span>Docker</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal-right reveal-right--delay-2">
+              <span class="skill-card__index">03</span>
+              <h3 class="skill-card__title">Design Produit</h3>
+              <p class="skill-card__desc">
+                Transformer des besoins flous en interfaces évidentes à utiliser
+                dès la première prise en main.
+              </p>
+              <div class="skill-card__tags">
+                <span>Figma</span><span>UI / UX</span
+                ><span>Design Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section class="section services">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up">— Services</span>
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">
+            Comment je peux aider
+          </h2>
+
+          <div class="services__grid">
+            <div class="service-card reveal-left">
+              <h3>Développement Frontend</h3>
+              <p>
+                Interfaces performantes au pixel près, construites avec une
+                architecture de composants moderne.
+              </p>
+            </div>
+            <div class="service-card reveal-right reveal-right--delay-1">
+              <h3>Architecture Backend</h3>
+              <p>
+                APIs scalables, conception de bases de données et infrastructure
+                qui évolue avec votre produit.
+              </p>
+            </div>
+            <div class="service-card reveal-left reveal-left--delay-2">
+              <h3>Design UI / UX</h3>
+              <p>
+                Systèmes d'interface ancrés dans de vrais parcours utilisateurs,
+                pas juste du vernis visuel.
+              </p>
+            </div>
+            <div class="service-card reveal-right reveal-right--delay-3">
+              <h3>Développement SaaS</h3>
+              <p>
+                Livraison de bout en bout — du premier wireframe au produit en
+                production.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ EDUCATION & EXPERIENCE ============ -->
+      <section class="section edu-exp" id="experience">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up">— Parcours</span>
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">
+            Formation & Expérience
+          </h2>
+
+          <div class="edu-exp__grid">
+            <!-- ---- EDUCATION COLUMN ---- -->
+            <div class="edu-exp__col reveal-left">
+              <h3 class="edu-exp__col-title">Formation</h3>
+
+              <div class="timeline">
+                <div class="timeline__line"></div>
+
+                <div class="timeline__item">
+                  <div class="timeline__dot"></div>
+                  <span class="timeline__year">2025 — 2026</span>
+                  <h3 class="timeline__role">Licence 1 en Informatique</h3>
+                  <p class="timeline__company">ENI Madagascar</p>
+                  <p class="timeline__desc">
+                    Étude des bases fondamentales de l'informatique, de
+                    l'algorithmique, des structures de données et de la
+                    programmation web.
+                  </p>
+                </div>
+
+                <div class="timeline__item">
+                  <div class="timeline__dot"></div>
+                  <span class="timeline__year">2024 — 2025</span>
+                  <h3 class="timeline__role">Baccalauréat Scientifique</h3>
+                  <p class="timeline__company">St Joseph Mahabo</p>
+                  <p class="timeline__desc">
+                    Obtention du diplôme de baccalauréat scientifique.
+                    Consolidation du raisonnement logique, des mathématiques et
+                    des sciences.
+                  </p>
+                </div>
+
+                <div class="timeline__item">
+                  <div class="timeline__dot"></div>
+                  <span class="timeline__year">2021 — 2022</span>
+                  <h3 class="timeline__role">BEPC</h3>
+                  <p class="timeline__company">CEG Sahamamy</p>
+                  <p class="timeline__desc">
+                    Brevet d'Études du Premier Cycle. Acquisition des
+                    connaissances générales et scientifiques de base.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- ---- EXPERIENCE COLUMN ---- -->
+            <div class="edu-exp__col reveal-right reveal-right--delay-1">
+              <h3 class="edu-exp__col-title">Expérience</h3>
+
+              <div class="timeline">
+                <div class="timeline__line"></div>
+
+                <div class="timeline__item">
+                  <div class="timeline__dot"></div>
+                  <span class="timeline__year">2025 — Présent</span>
+                  <h3 class="timeline__role">Développeur Web — Projets Personnels</h3>
+                  <p class="timeline__company">Portfolio &amp; Créations Indépendantes</p>
+                  <p class="timeline__desc">
+                    Conception de mon portfolio personnel en HTML &amp; CSS pur.
+                    Exploration des bonnes pratiques du web moderne : responsive
+                    design, animations CSS et architecture de code propre.
+                  </p>
+                </div>
+
+                <div class="timeline__item">
+                  <div class="timeline__dot"></div>
+                  <span class="timeline__year">2025 — 2026</span>
+                  <h3 class="timeline__role">Développeur Web — Projets Académiques</h3>
+                  <p class="timeline__company">ENI Madagascar</p>
+                  <p class="timeline__desc">
+                    Réalisation de projets d'études : calculatrice interactive,
+                    résolution de Cramer, traitement d'images, gestion de
+                    panneaux et datatables — en HTML, CSS et JavaScript.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="section work" id="work">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up"
+            >— Travaux Sélectionnés</span
+          >
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">
+            Projets qui valent le détour
+          </h2>
+
+          <div class="projects__grid">
+            <article class="project-card reveal-left">
+              <div class="project-card__image">
+                <img
+                  src="./assets/portfolio.png"
+                  alt="Portfolio personnel de Mioty Mampiray"
+                />
+                <span class="project-card__badge">Projet Personnel</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Portfolio Personnel</h3>
+                <p>
+                  Mon site portfolio conçu entièrement en HTML et CSS pur —
+                  design moderne, responsive et animations fluides sans
+                  JavaScript.
+                </p>
+                <div class="project-card__tags">
+                  <span>HTML</span><span>CSS</span>
+                </div>
+                <a href="https://github.com/miotyfanejamampiray-beep/Portfolio_Mioty.git" class="link-underline link-underline--sm"
+                  >Voir le projet <span>→</span></a
+                >
+              </div>
+            </article>
+
+            <article class="project-card reveal-right reveal-right--delay-1">
+              <div class="project-card__image">
+                <img
+                  src="./assets/calculatrice.png"
+                  alt="Calculatrice interactive"
+                />
+                <span class="project-card__badge">Projet Académique</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Calculatrice Interactive</h3>
+                <p>
+                  Une calculatrice web complète avec interface intuitive,
+                  opérations avancées et design soigné — réalisée dans le cadre
+                  des cours à l'ENI.
+                </p>
+                <div class="project-card__tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <a href="https://github.com/miotyfanejamampiray-beep/Calculatrices.git" class="link-underline link-underline--sm"
+                  >Voir le projet <span>→</span></a
+                >
+              </div>
+            </article>
+
+            <article class="project-card reveal-left reveal-left--delay-2">
+              <div class="project-card__image">
+                <img
+                  src="./assets/cramer_datatable_image_panneau.png"
+                  alt="Projets Cramer, Datatable, Image et Panneaux"
+                />
+                <span class="project-card__badge">Projet Académique</span>
+              </div>
+              <div class="project-card__body">
+                <h3>Cramer / Image / Panneaux / Datatable</h3>
+                <p>
+                  Ensemble de mini-projets académiques : résolution de systèmes
+                  par la méthode de Cramer, traitement d'images, gestion de
+                  panneaux dynamiques et datatables interactifs.
+                </p>
+                <div class="project-card__tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <a href="https://github.com/miotyfanejamampiray-beep/Cramer-Image-Panneaux-Datatable.git" class="link-underline link-underline--sm"
+                  >Voir le projet <span>→</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CERTIFICATIONS ============ -->
+      <section class="section certs">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up">— Certifications</span>
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">
+            Diplômes &amp; Formations
+          </h2>
+
+          <div class="certs__grid">
+            <div class="cert-card reveal-left">
+              <span class="cert-card__year">2025 — 2026</span>
+              <h3>Licence 1 Informatique</h3>
+              <p>ENI Madagascar</p>
+            </div>
+            <div class="cert-card reveal-up reveal-up--delay-1">
+              <span class="cert-card__year">2024 — 2025</span>
+              <h3>Baccalauréat Scientifique</h3>
+              <p>St Joseph Mahabo</p>
+            </div>
+            <div class="cert-card reveal-right reveal-right--delay-2">
+              <span class="cert-card__year">2021 — 2022</span>
+              <h3>BEPC</h3>
+              <p>CEG Sahamamy</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIALS ============ -->
+      <section class="section testimonials">
+        <div class="section__inner">
+          <span class="section-tag section-tag--center reveal-up">— Témoignages</span>
+          <h2 class="section-title section-title--center reveal-up reveal-up--delay-1">
+            Ce qu'ils disent de moi
+          </h2>
+
+          <div class="testimonials__grid">
+            <div class="testimonial-card reveal-left">
+              <p>
+                "Mioty fait preuve d'une rigueur remarquable dans ses projets.
+                Son portfolio en HTML/CSS pur démontre une vraie maîtrise
+                des standards du web."
+              </p>
+              <div class="testimonial-card__author">
+                <span class="testimonial-card__name">Enseignant Référent</span>
+                <span class="testimonial-card__role"
+                  >Département Informatique, ENI Madagascar</span
+                >
+              </div>
+            </div>
+            <div class="testimonial-card reveal-up reveal-up--delay-1">
+              <p>
+                "Un camarade toujours prêt à aider et à partager ses
+                connaissances. Ses projets de calculatrice et de Cramer étaient
+                parmi les plus aboutis de la promo."
+              </p>
+              <div class="testimonial-card__author">
+                <span class="testimonial-card__name">Camarade de Promotion</span>
+                <span class="testimonial-card__role"
+                  >Licence 1 Informatique, ENI Madagascar</span
+                >
+              </div>
+            </div>
+            <div class="testimonial-card reveal-right reveal-right--delay-2">
+              <p>
+                "Son sens du détail et sa passion pour le code propre se voient
+                dans chaque ligne. Un développeur prometteur avec un vrai œil
+                pour le design."
+              </p>
+              <div class="testimonial-card__author">
+                <span class="testimonial-card__name">Superviseur de Projet</span>
+                <span class="testimonial-card__role">ENI Madagascar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="section__inner contact__grid">
+          <div class="reveal-left">
+            <span class="section-tag">— Contact</span>
+            <h2 class="section-title">
+              Construisons<br /><em>quelque chose de génial.</em>
+            </h2>
+            <p class="about__text">
+              Vous avez un projet en tête ou vous voulez simplement discuter ?
+              Ma boîte mail est toujours ouverte — je réponds généralement sous
+              24h.
+            </p>
+            <div class="contact__detail">
+              <span>Email</span>
+              <a href="mailto:miotyfanejamampiray@gmail.com"
+                >miotyfanejamampiray@gmail.com</a
+              >
+            </div>
+            <div class="contact__detail">
+              <span>Basé à</span>
+              <a href="#">Toliara · Télétravail · International</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal-right reveal-right--delay-1">
+            <div class="contact-form__field">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Joe Doe" />
+            </div>
+            <div class="contact-form__field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="exemple@gmail.com"
+              />
+            </div>
+            <div class="contact-form__field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Parlez-moi de votre projet..."
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Envoyer le Message</span>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <a href="#hero" class="nav__logo">MM<span class="dot">.</span></a>
+        <div class="footer__socials">
+          <a href="https://github.com/miotyfanejamampiray-beep  ">GitHub</a>
+          <a
+            href="https://www.linkedin.com/in/mioty-faneja-mampiray-896924425?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            >LinkedIn</a
+          >
+          <a href="https://www.facebook.com/profile.php?id=61585612469479"
+            >Facebook</a
+          >
+          <a href="https://x.com/NahIndramyao">Twitter</a>
+        </div>
+        <p class="footer__copy">© 2026 Mioty Mampiray. Tous droits réservés.</p>
+      </div>
+    </footer>
+  </body>
+</html>
